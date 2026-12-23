@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meghana | My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f3ff;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: #6c4ab6;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        /* Navigation */
+        nav {
+            margin-top: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        /* Sections */
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #ddd;
+        }
+
+        h2 {
+            color: #6c4ab6;
+            margin-bottom: 20px;
+        }
+
+        /* Profile Image */
+        .profile {
+            text-align: center;
+        }
+
+        .profile img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #6c4ab6;
+            margin-bottom: 15px;
+        }
+
+        /* Skills */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            list-style: none;
+        }
+
+        .skills li {
+            background: #eee7ff;
+            color: #6c4ab6;
+            padding: 12px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        /* Projects */
+        .project-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .project-card {
+            background: #f5f0ff;
+            padding: 20px;
+            border-radius: 12px;
+            flex: 1;
+            min-width: 200px;
+            border-left: 5px solid #6c4ab6;
+        }
+
+        .project-card h3 {
+            color: #6c4ab6;
+            margin-bottom: 10px;
+        }
+
+        /* Contact Form */
+        label {
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        button {
+            background: #6c4ab6;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #50358f;
+        }
+
+        /* Footer */
+        footer {
+            background: #6c4ab6;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            section {
+                margin: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Marriboyana Meghana</h1>
+        <p>Computer Science Student | Web Developer</p>
+
+        <!-- Navigation Menu -->
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="profile">
+        <h2>About Me</h2>
+
+        <img src="meghana.png"
+             alt="Meghana's profile picture">
+
+        <h3>Hello! I am Meghana</h3>
+
+        <p>
+            I am a Computer Science Engineering student.
+            I am interested in programming, web development
+            and technology. My goal is to become a skilled
+            software developer.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <ul class="skills">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Python</li>
+            <li>Java</li>
+            <li>SQL</li>
+            <li>Problem Solving</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>
+                    A personal website created using
+                    HTML and CSS to display my profile.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Student Management System</h3>
+                <p>
+                    A simple project used to manage
+                    student details and records.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Online Calculator</h3>
+                <p>
+                    A calculator project used to
+                    perform basic mathematical operations.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form action="#" method="get">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name"
+                   name="name"
+                   placeholder="Enter your name"
+                   required>
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email"
+                   name="email"
+                   placeholder="Enter your email"
+                   required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message"
+                      name="message"
+                      rows="5"
+                      placeholder="Write your message"
+                      required></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Marriboyana Meghana | My Portfolio</p>
+        <p>Thank you for visiting my website!</p>
+    </footer>
+
+</body>
+</html>
