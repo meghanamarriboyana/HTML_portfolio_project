@@ -1,0 +1,277 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5ff;
+    color: #222;
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Navigation */
+header {
+    background-color: #6c63ff;
+    padding: 15px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #ffe66d;
+}
+
+#themeToggle {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: white;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Home Section */
+.home {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.home-content h1 {
+    font-size: 40px;
+}
+
+.home-content span {
+    color: #6c63ff;
+}
+
+.home-content h3 {
+    margin: 10px 0;
+}
+
+.home-content p {
+    max-width: 600px;
+    margin: 15px auto;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #6c63ff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    text-decoration: none;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background-color: #5148d8;
+}
+
+/* Common Sections */
+.section {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #6c63ff;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background-color: #6c63ff;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 20px;
+}
+
+/* Projects */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-card h3 {
+    color: #6c63ff;
+    margin-bottom: 10px;
+}
+
+/* Contact Form */
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.error-message {
+    color: red;
+    text-align: left;
+    font-size: 14px;
+}
+
+.success-message {
+    color: green;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #6c63ff;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Back to Top Button */
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 25px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+#backToTop.show {
+    display: block;
+}
+
+#backToTop:hover {
+    background-color: #5148d8;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background-color: #171724;
+    color: #f5f5f5;
+}
+
+body.dark-mode .project-card {
+    background-color: #29293d;
+    color: white;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #29293d;
+    color: white;
+    border-color: #666;
+}
+
+body.dark-mode .section h2,
+body.dark-mode .project-card h3 {
+    color: #aaa4ff;
+}
+
+body.dark-mode .home-content span {
+    color: #aaa4ff;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .home-content h1 {
+        font-size: 30px;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 40px 6%;
+    }
+}
